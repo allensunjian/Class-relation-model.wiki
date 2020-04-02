@@ -3,12 +3,12 @@
 * 依赖关系
     在依赖关系中，如果被依赖类确实会导致依赖类无法通过编译阶段。
     
-![](https://github.com/allensunjian/image/blob/master/reglation_model/%E4%BE%9D%E8%B5%96%E5%85%B3%E7%B3%BB.png)
+![](https://github.com/allensunjian/image/blob/master/reglation_model/1.png)
 
 
 * 泛化关系
     泛化关系是依赖关系得特例，指的是继承关系。
-![](https://github.com/allensunjian/image/blob/master/reglation_model/%E5%85%B3%E8%81%94%E5%85%B3%E7%B3%BB.png)
+![](https://github.com/allensunjian/image/blob/master/reglation_model/2.png)
 
 
 * 实现关系
